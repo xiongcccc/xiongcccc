@@ -20,14 +20,17 @@ I focus on database internals, production practices, and data infrastructure in 
 <img src="./assets/pg-elephant.svg" align="right" width="88" alt="A gently animated PostgreSQL elephant">
 
 - PostgreSQL ACE / MVP and an active contributor to the Chinese PostgreSQL community
-- Chinese translator of PostgreSQL 14 Internals
+- Chinese translator of PostgreSQL 14 Internals and PostgreSQL 18: Query Optimization
 - Author of PostgreSQL DBA Daily
 - Founder and maintainer of PostgreSQL-focused open-source projects, including pg-mastery, pgcheck, and postgres-howto
 - Writer behind **PostgreSQL 学徒**, with 100+ technical articles
 
 ## 🧭 代表作品
 
-- 📖 **[《PostgreSQL 内参：深入解析运行原理》](https://postgres-internals.cn/)**<br>
+- 📘 **[《PostgreSQL 18 查询优化》](https://postgres-internals.cn/query-optimization-18/introduction/)**<br>
+  《PostgreSQL 18: Query Optimization》中文版，涵盖查询规划与执行、访问与连接方法、统计信息和性能剖析。
+
+- 📖 **[《PostgreSQL 内参：深入解析运行原理》](https://postgres-internals.cn/internals/)**<br>
   《PostgreSQL 14 Internals》中文版，系统梳理 PostgreSQL 的内部工作机制。
 
 - 🧰 **[PostgreSQL 中文 HowTo](https://postgres-howto.cn/)**<br>
