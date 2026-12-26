@@ -54,11 +54,11 @@ I focus on database internals, production practices, and data infrastructure in 
 ## ✍️ 最近写了
 
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-25 · [2026 年终总结：给自己做一次 ANALYZE](https://xiongcc.cn/2026/12/25/2026-year-in-review/)
 - 2026-12-17 · [2026 年 12 月，某数据库从业者的一天](https://xiongcc.cn/2026/12/17/a-day-in-the-life-of-a-database-practitioner/)
 - 2026-10-30 · [《PostgreSQL 内参》中文版之后，轮到查询优化了](https://xiongcc.cn/2026/10/30/postgresql-query-optimization-chinese-edition/)
 - 2026-10-12 · [当错误也能被完美论证，我们凭什么相信？](https://xiongcc.cn/2026/10/12/trust-and-judgment-in-the-age-of-ai/)
 - 2026-09-24 · [重新学习，持续成长：市场工作的实践与思考](https://xiongcc.cn/2026/09/24/learning-and-growing-in-technical-marketing/)
-- 2026-09-07 · [PostgreSQL 的 2026 与下一个十年](https://xiongcc.cn/2026/09/07/postgresql-2026-next-decade/)
 <!-- BLOG-POST-LIST:END -->
 
 > 这个列表由 GitHub Actions 每天从 [xiongcc.cn](https://xiongcc.cn) 自动更新。
